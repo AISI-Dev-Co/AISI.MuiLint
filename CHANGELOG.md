@@ -31,6 +31,10 @@ own 26R1 screens (3,508 files, 265 event handlers, 486 screen extensions) withou
 - A decorator on a line of its own, such as `@viewInfo({ ... })`, was read as a member named after the decorator's
   last letter.
 - VSIX: findings in an open HTML file were listed twice in the Error List.
+- **AISI0029** reported a field added by a `PXCacheExtension` that wasn't built into `Bin` yet. The properties of
+  every cache extension in the site's C# now count as fields of the DAC it extends and the DACs derived from it: in
+  `App_RuntimeCode`, and in extension libraries under `App_Data/Projects`. Custom features in a
+  `PXCacheExtension<FeaturesSet>` count for **AISI0031** the same way.
 
 ## [0.4.0] - 2026-10-13
 
