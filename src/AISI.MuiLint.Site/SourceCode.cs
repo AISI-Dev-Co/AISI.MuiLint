@@ -19,7 +19,7 @@ namespace AISI.MuiLint.Site
                     continue;
                 }
 
-                var folders = new Stack<string>();
+                Stack<string> folders = new Stack<string>();
                 folders.Push(root);
                 while (folders.Count > 0)
                 {
